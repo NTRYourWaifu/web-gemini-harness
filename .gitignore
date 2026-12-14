@@ -1,0 +1,10 @@
+# Local runtime & secrets (NEVER commit)
+config.json
+data/
+logs/
+bin/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.pem

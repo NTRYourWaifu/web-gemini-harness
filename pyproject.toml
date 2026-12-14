@@ -1,0 +1,12 @@
+[project]
+name = "web-gemini-harness"
+version = "0.1.0"
+description = "Local MCP harness, Windows Job Object sandbox, and Tampermonkey companion scripts for Web Gemini (gemini.google.com)."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.10,<2",
+    "send2trash>=1.8",
+    "psutil>=5.9",
+    "keyring>=25",
+    "bcrypt>=4",
+]
